@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "用量与余额",
+    "description": "在左侧栏常驻展示阿里云账户余额与卡券结余，以及今日 / 本月 / 累计 token 用量、近 7 天趋势和各模型占比。",
+    "detail": "docs/DETAIL.md"
+  }
+}
