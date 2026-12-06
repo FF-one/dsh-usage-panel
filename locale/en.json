@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Usage & balance",
+    "description": "Left-rail panel with Aliyun account balance and coupon credit, plus today / this month / total token usage, a 7-day trend and per-model breakdown.",
+    "detail": "docs/DETAIL.md"
+  }
+}
