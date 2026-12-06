@@ -1,0 +1,39 @@
+{
+    "name":  "dsh-usage-panel",
+    "version":  "0.2.1",
+    "type":  "module",
+    "description":  "DSH left-rail panel: Aliyun coupon balance plus today/month/total token usage",
+    "license":  "MIT",
+    "keywords":  [
+                     "dsh",
+                     "dsh-bundle",
+                     "usage",
+                     "tokens",
+                     "aliyun",
+                     "billing"
+                 ],
+    "exports":  {
+                    ".":  "./lib/index.js",
+                    "./client":  "./lib/client.js",
+                    "./icon":  "./assets/icon.svg",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./package.json":  "./package.json",
+                    "./cordis.patch.yml":  "./cordis.patch.yml"
+                },
+    "files":  [
+                  "lib",
+                  "assets",
+                  "locale",
+                  "docs",
+                  "cordis.patch.yml",
+                  "README.md"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web"
+                           }
+            }
+}
